@@ -1,0 +1,107 @@
+/* MARTA AYALA — Japandi: blanco puro, negro tinta, dorado suave */
+:root {
+    --cream:        #FAFAF8;
+    --cream-dark:   #F0EDE8;
+    --terracota:    #1A1A1A;
+    --terracota-dk: #000000;
+    --brown:        #1A1A1A;
+    --brown-mid:    #4A4A4A;
+    --brown-light:  #9A9A9A;
+    --sand:         #DEDAD4;
+    --white:        #FFFFFF;
+    --gold:         #B8956A;
+    --font-display: 'Noto Serif', Georgia, serif;
+    --font-body:    'DM Sans', sans-serif;
+    --transition:   0.4s ease;
+    --radius:       0px;
+    --shadow:       0 2px 16px rgba(0,0,0,.06);
+    --shadow-hover: 0 8px 32px rgba(0,0,0,.12);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-body); background: var(--white); color: var(--brown); font-weight: 300; line-height: 1.8; overflow-x: hidden; }
+.py-6 { padding-top: 6rem; padding-bottom: 6rem; }
+.mb-6 { margin-bottom: 4rem; }
+
+#mainNav { background: rgba(255,255,255,.97); border-bottom: 1px solid var(--sand); padding: 1.2rem 0; transition: box-shadow var(--transition); }
+#mainNav.scrolled { box-shadow: 0 1px 12px rgba(0,0,0,.05); }
+.brand-initials { font-family: var(--font-display); font-size: 1rem; font-weight: 700; color: var(--gold); letter-spacing: 0.3em; }
+.brand-name { font-family: var(--font-display); font-size: 0.9rem; font-weight: 300; font-style: italic; color: var(--brown); margin-left: 0.6rem; letter-spacing: 0.08em; }
+.nav-link { font-family: var(--font-body); font-size: 0.75rem; font-weight: 400; letter-spacing: 0.2em; text-transform: uppercase; color: var(--brown-mid) !important; padding: 0.4rem 0.75rem !important; transition: color var(--transition); }
+.nav-link:hover { color: var(--brown) !important; }
+.dropdown-menu { border: 1px solid var(--sand); border-top: 1px solid var(--brown); background: var(--white); box-shadow: var(--shadow); padding: 0.4rem 0; }
+.dropdown-item { font-family: var(--font-body); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--brown-mid); padding: 0.5rem 1.25rem; transition: background var(--transition), color var(--transition); }
+.dropdown-item:hover { background: var(--cream); color: var(--brown); }
+.btn-contacto { font-family: var(--font-body); font-size: 0.72rem; font-weight: 400; letter-spacing: 0.2em; text-transform: uppercase; color: var(--white) !important; background: var(--brown); border: 1px solid var(--brown); padding: 0.5rem 1.4rem; transition: all var(--transition); text-decoration: none; }
+.btn-contacto:hover { background: var(--gold); border-color: var(--gold); }
+
+.btn-primary-custom { font-family: var(--font-body); font-size: 0.75rem; font-weight: 400; letter-spacing: 0.25em; text-transform: uppercase; color: var(--white); background: var(--brown); border: 1px solid var(--brown); padding: 0.9rem 2.5rem; transition: all var(--transition); text-decoration: none; display: inline-block; }
+.btn-primary-custom:hover { background: var(--gold); border-color: var(--gold); color: var(--white); }
+.btn-outline-custom { font-family: var(--font-body); font-size: 0.75rem; font-weight: 400; letter-spacing: 0.25em; text-transform: uppercase; color: var(--white); background: transparent; border: 1px solid rgba(255,255,255,.5); padding: 0.9rem 2.5rem; transition: all var(--transition); text-decoration: none; display: inline-block; }
+.btn-outline-custom:hover { border-color: var(--white); background: rgba(255,255,255,.1); color: var(--white); }
+
+.section-label { font-family: var(--font-body); font-size: 0.65rem; font-weight: 400; letter-spacing: 0.4em; text-transform: uppercase; color: var(--gold); margin-bottom: 1rem; }
+.section-title { font-family: var(--font-display); font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 400; color: var(--brown); line-height: 1.2; margin-bottom: 0; }
+.section-title em { font-style: italic; color: var(--gold); font-weight: 300; }
+
+/* HERO — minimalista con gran espacio negativo */
+.hero-section { position: relative; background: var(--white); min-height: 100vh; overflow: hidden; }
+.hero-texture {
+    position: absolute; inset: 0;
+    background: linear-gradient(to right, var(--white) 60%, var(--cream) 100%);
+    pointer-events: none;
+}
+/* Línea fina horizontal central */
+.hero-section::before { content: ''; position: absolute; top: 50%; left: 8%; right: 8%; height: 1px; background: var(--sand); z-index: 0; }
+.hero-content { padding-top: 10rem; padding-bottom: 5rem; position: relative; z-index: 1; animation: fadeUp 1s ease both; }
+.hero-eyebrow { font-family: var(--font-body); font-size: 0.65rem; font-weight: 400; letter-spacing: 0.5em; text-transform: uppercase; color: var(--gold); margin-bottom: 2rem; }
+.hero-title { font-family: var(--font-display); font-size: clamp(3rem, 5.5vw, 6rem); font-weight: 300; line-height: 1.1; color: var(--brown); margin-bottom: 2rem; }
+.hero-title em { font-style: italic; color: var(--gold); }
+.hero-subtitle { font-family: var(--font-body); font-size: 0.78rem; font-weight: 300; letter-spacing: 0.3em; color: var(--brown-light); text-transform: uppercase; }
+.hero-image-placeholder { width: 380px; height: 500px; margin-top: 8rem; position: relative; animation: fadeUp 1.2s 0.2s ease both; }
+.placeholder-inner { width: 100%; height: 100%; background: var(--cream); border: 1px solid var(--sand); display: flex; align-items: center; justify-content: center; color: var(--brown-light); font-family: var(--font-body); font-size: 0.7rem; letter-spacing: 0.15em; text-align: center; text-transform: uppercase; }
+.hero-image-placeholder::before { content: ''; position: absolute; top: 20px; left: 20px; right: -20px; bottom: -20px; border: 1px solid var(--gold); opacity: 0.3; z-index: -1; }
+.scroll-hint { position: absolute; bottom: 2.5rem; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 0.5rem; text-decoration: none; color: var(--brown-light); font-family: var(--font-body); font-size: 0.62rem; letter-spacing: 0.25em; text-transform: uppercase; animation: fadeIn 2s 1s ease both; z-index: 2; }
+.scroll-line { width: 1px; height: 40px; background: linear-gradient(to bottom, var(--gold), transparent); animation: scrollPulse 2s ease-in-out infinite; }
+
+.disciplinas-section { background: var(--cream); }
+.disciplina-card { display: block; text-decoration: none; color: inherit; background: var(--white); border: 1px solid var(--sand); overflow: hidden; transition: all var(--transition); height: 100%; }
+.disciplina-card:hover { box-shadow: var(--shadow-hover); color: inherit; border-color: var(--gold); }
+.disciplina-card--featured { border-color: var(--gold); }
+.disciplina-img { height: 200px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.disciplina-pintura { background: var(--cream); }
+.disciplina-escultura { background: linear-gradient(135deg, var(--cream-dark), var(--cream)); }
+.disciplina-ceramica { background: var(--cream-dark); }
+.disciplina-restauracion { background: linear-gradient(135deg, var(--cream), var(--cream-dark)); }
+.disciplina-img-placeholder { font-family: var(--font-display); font-size: 3rem; font-weight: 300; font-style: italic; color: var(--gold); opacity: 0.5; }
+.disciplina-body { padding: 1.5rem; }
+.disciplina-title { font-family: var(--font-display); font-size: 1.25rem; font-weight: 400; color: var(--brown); margin-bottom: 0.5rem; }
+.disciplina-text { font-family: var(--font-body); font-size: 0.83rem; color: var(--brown-mid); line-height: 1.7; margin-bottom: 1rem; }
+.disciplina-link { font-family: var(--font-body); font-size: 0.7rem; font-weight: 400; letter-spacing: 0.2em; color: var(--gold); text-transform: uppercase; transition: letter-spacing var(--transition); }
+.disciplina-card:hover .disciplina-link { letter-spacing: 0.3em; }
+
+.sobre-section { background: var(--white); }
+.sobre-image-wrap { position: relative; display: inline-block; width: 100%; max-width: 420px; }
+.sobre-image-placeholder { width: 100%; aspect-ratio: 3/4; background: var(--cream); border: 1px solid var(--sand); display: flex; align-items: center; justify-content: center; color: var(--brown-light); font-family: var(--font-body); font-size: 0.7rem; letter-spacing: 0.15em; text-align: center; text-transform: uppercase; position: relative; z-index: 1; }
+.sobre-deco { position: absolute; bottom: -16px; right: -16px; width: 70%; height: 70%; border: 1px solid var(--gold); opacity: 0.3; z-index: 0; }
+.sobre-text { font-family: var(--font-body); font-size: 0.9rem; color: var(--brown-mid); line-height: 1.9; margin-bottom: 1rem; }
+
+.cta-section { background: var(--brown); }
+.cta-inner { max-width: 560px; margin: 0 auto; }
+.cta-section .section-label { color: var(--gold); }
+.cta-title { font-family: var(--font-display); font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 300; font-style: italic; color: var(--white); line-height: 1.2; }
+.cta-text { font-family: var(--font-body); font-size: 0.88rem; color: rgba(255,255,255,.5); margin-top: 0.75rem; }
+.cta-section .btn-primary-custom { background: var(--gold); border-color: var(--gold); color: var(--white); }
+.cta-section .btn-primary-custom:hover { background: #9a7a55; border-color: #9a7a55; }
+
+.site-footer { background: var(--brown); border-top: 1px solid rgba(255,255,255,.06); }
+.site-footer .brand-initials { color: var(--gold); }
+.site-footer .brand-name { color: rgba(255,255,255,.5); }
+.footer-copy { font-family: var(--font-body); font-size: 0.72rem; letter-spacing: 0.1em; color: rgba(255,255,255,.25); }
+
+@keyframes fadeUp { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:translateY(0); } }
+@keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
+@keyframes scrollPulse { 0%,100% { opacity:.4; transform:scaleY(1); } 50% { opacity:1; transform:scaleY(1.15); } }
+
+@media (max-width:991px) { .hero-content { padding-top:7rem; } .hero-section::before { display:none; } .py-6 { padding-top:4rem; padding-bottom:4rem; } .navbar-collapse { background:var(--white); padding:1rem; margin-top:0.5rem; border:1px solid var(--sand); } }
+@media (max-width:575px) { .hero-title { font-size:2.8rem; } .hero-actions .btn-primary-custom, .hero-actions .btn-outline-custom { display:block; width:100%; text-align:center; margin-bottom:.75rem; } .hero-actions .btn-primary-custom { margin-right:0!important; } }

@@ -1,0 +1,53 @@
+/* MALENA AYÓN — interior.css */
+.bg-cream{background:#FDF9F4}
+.interior-header{position:relative;padding-top:8rem;padding-bottom:4rem;overflow:hidden}
+.interior-header--sobre{background:linear-gradient(135deg,#E8F0E8,#D8EAD8)}
+.interior-header--servicios{background:linear-gradient(135deg,#F5EFE5,#EAE0D0)}
+.interior-header--contacto{background:linear-gradient(135deg,#FDF9F4,#F0EAE0)}
+.interior-header-texture{position:absolute;inset:0;pointer-events:none}
+.interior-header-inner{max-width:560px}
+.interior-title{font-family:'EB Garamond',Georgia,serif;font-size:clamp(2.5rem,5vw,4.5rem);font-weight:400;font-style:italic;color:#0E2518;line-height:1.1;margin:.25rem 0 0}
+.sobre-img-wrap{position:relative;display:inline-block;width:100%}
+.sobre-img-placeholder{width:100%;aspect-ratio:3/4;background:#F5EFE5;border:1px solid #C8D8C8;border-radius:200px 200px 0 0;display:flex;align-items:center;justify-content:center;color:#7A9E84;font-family:'Karla',sans-serif;font-size:.75rem;letter-spacing:.12em;text-align:center;text-transform:uppercase;position:relative;z-index:1}
+.sobre-img-deco{position:absolute;bottom:-12px;right:-12px;width:65%;height:65%;border:1px solid #D4B896;opacity:.3;z-index:0}
+.bio-text{font-family:'Karla',sans-serif;font-size:.92rem;color:#2E5A3C;line-height:1.9;margin-bottom:1.1rem}
+.datos-rapidos{border-top:1px solid #C8D8C8;padding-top:1.5rem}
+.dato-item{display:flex;flex-direction:column;margin-bottom:1.1rem}
+.dato-label{font-family:'Karla',sans-serif;font-size:.65rem;font-weight:500;letter-spacing:.25em;text-transform:uppercase;color:#D4B896;margin-bottom:.2rem}
+.dato-val{font-family:'Karla',sans-serif;font-size:.88rem;color:#2E5A3C}
+.timeline-item{display:flex;gap:2rem;margin-bottom:2rem;padding-bottom:2rem;border-bottom:1px solid #C8D8C8}
+.timeline-item:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+.timeline-year{font-family:'EB Garamond',Georgia,serif;font-size:1.2rem;font-style:italic;font-weight:400;color:#D4B896;min-width:52px;padding-top:.1rem}
+.timeline-title{font-family:'EB Garamond',Georgia,serif;font-size:1.05rem;font-weight:400;font-style:italic;color:#0E2518;margin-bottom:.2rem}
+.timeline-place{font-family:'Karla',sans-serif;font-size:.82rem;color:#7A9E84;margin-bottom:0}
+.servicio-card{background:#FDF9F4;border:1px solid #C8D8C8;border-radius:4px;padding:2.5rem;height:100%;transition:all .35s ease}
+.servicio-card:hover{box-shadow:0 16px 48px rgba(14,37,24,.12);border-color:#D4B896}
+.servicio-card--featured{border-color:#1E4A2E;border-width:2px;background:#FFFFFF}
+.servicio-num{font-family:'EB Garamond',Georgia,serif;font-size:3rem;font-style:italic;font-weight:400;color:#D4B896;opacity:.5;line-height:1;margin-bottom:.75rem}
+.servicio-titulo{font-family:'EB Garamond',Georgia,serif;font-size:1.5rem;font-style:italic;font-weight:400;color:#0E2518;margin-bottom:.75rem}
+.servicio-texto{font-family:'Karla',sans-serif;font-size:.88rem;color:#2E5A3C;line-height:1.8;margin-bottom:1.25rem}
+.servicio-lista{list-style:none;padding:0;margin-bottom:1.5rem}
+.servicio-lista li{font-family:'Karla',sans-serif;font-size:.83rem;color:#2E5A3C;padding:.35rem 0 .35rem 1rem;border-bottom:1px solid #E8F0E8;position:relative}
+.servicio-lista li::before{content:'✦';position:absolute;left:0;color:#D4B896;font-size:.6rem}
+.servicio-link{font-family:'Karla',sans-serif;font-size:.72rem;font-weight:500;letter-spacing:.15em;color:#D4B896;text-transform:uppercase;text-decoration:none;transition:letter-spacing .35s ease}
+.servicio-link:hover{letter-spacing:.22em}
+.proceso-step{text-align:center;padding:2rem 1.5rem;background:#FFFFFF;border:1px solid #C8D8C8;border-radius:4px;height:100%}
+.proceso-num{font-family:'EB Garamond',Georgia,serif;font-size:3rem;font-style:italic;font-weight:400;color:#D4B896;line-height:1;margin-bottom:1rem}
+.proceso-titulo{font-family:'EB Garamond',Georgia,serif;font-size:1.2rem;font-style:italic;font-weight:400;color:#0E2518;margin-bottom:.5rem}
+.proceso-texto{font-family:'Karla',sans-serif;font-size:.85rem;color:#7A9E84;line-height:1.7;margin-bottom:0}
+.contacto-info{border-top:1px solid #C8D8C8;padding-top:1.5rem}
+.contacto-info-item{display:flex;flex-direction:column;margin-bottom:1.25rem}
+.contacto-info-label{font-family:'Karla',sans-serif;font-size:.65rem;font-weight:500;letter-spacing:.25em;text-transform:uppercase;color:#D4B896;margin-bottom:.2rem}
+.contacto-info-val{font-family:'Karla',sans-serif;font-size:.9rem;color:#2E5A3C;text-decoration:none}
+a.contacto-info-val:hover{color:#1E4A2E}
+.contacto-form-wrap{background:#FDF9F4;border:1px solid #C8D8C8;border-radius:4px;padding:2.5rem}
+.form-label-custom{font-family:'Karla',sans-serif;font-size:.68rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:#2E5A3C;margin-bottom:.4rem;display:block}
+.form-control-custom{width:100%;background:#FFFFFF;border:1px solid #C8D8C8;border-radius:2px;padding:.75rem 1rem;font-family:'Karla',sans-serif;font-size:.9rem;color:#0E2518;outline:none;transition:border-color .35s ease;-webkit-appearance:none}
+.form-control-custom::placeholder{color:#7A9E84}
+.form-control-custom:focus{border-color:#1E4A2E;box-shadow:0 0 0 3px rgba(30,74,46,.1)}
+textarea.form-control-custom{resize:vertical;min-height:140px}
+.form-note{font-family:'Karla',sans-serif;font-size:.7rem;color:#7A9E84;margin-bottom:0}
+.form-success{background:#F5EFE5;border:1px solid #C8D8C8;border-left:3px solid #1E4A2E;padding:2rem;margin-bottom:1.5rem}
+.form-success-title{font-family:'EB Garamond',Georgia,serif;font-size:1.5rem;font-style:italic;font-weight:400;color:#0E2518;margin-bottom:.5rem}
+.form-success-text{font-family:'Karla',sans-serif;font-size:.88rem;color:#2E5A3C;margin-bottom:0}
+@media(max-width:767px){.contacto-form-wrap{padding:1.5rem}.servicio-card{padding:1.75rem}.timeline-item{gap:1rem}}

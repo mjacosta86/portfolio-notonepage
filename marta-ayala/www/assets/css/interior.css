@@ -1,0 +1,53 @@
+/* MARTA AYALA — interior.css — Japandi */
+.bg-cream { background:#FAFAF8; }
+.interior-header { position:relative; padding-top:8rem; padding-bottom:4rem; overflow:hidden; }
+.interior-header--sobre       { background:linear-gradient(160deg,#F5F2EE,#EEEAE4); }
+.interior-header--servicios   { background:linear-gradient(160deg,#F2EFEB,#FAFAF8); }
+.interior-header--contacto    { background:linear-gradient(160deg,#FAFAF8,#F5F2EE); }
+.interior-header-texture { position:absolute; inset:0; pointer-events:none; }
+.interior-header-inner { max-width:560px; }
+.interior-title { font-family:'Noto Serif',Georgia,serif; font-size:clamp(2.5rem,5vw,4rem); font-weight:300; color:#1A1A1A; line-height:1.1; margin:.25rem 0 0; }
+.sobre-img-wrap { position:relative; display:inline-block; width:100%; }
+.sobre-img-placeholder { width:100%; aspect-ratio:3/4; background:#F0EDE8; border:1px solid #DEDAD4; display:flex; align-items:center; justify-content:center; color:#9A9A9A; font-family:'DM Sans',sans-serif; font-size:.75rem; letter-spacing:.12em; text-align:center; text-transform:uppercase; position:relative; z-index:1; }
+.sobre-img-deco { position:absolute; bottom:-16px; right:-16px; width:65%; height:65%; border:1px solid #B8956A; opacity:.25; z-index:0; }
+.bio-text { font-family:'DM Sans',sans-serif; font-size:.9rem; color:#4A4A4A; line-height:1.9; margin-bottom:1.1rem; }
+.datos-rapidos { border-top:1px solid #DEDAD4; padding-top:1.5rem; }
+.dato-item { display:flex; flex-direction:column; margin-bottom:1.1rem; }
+.dato-label { font-family:'DM Sans',sans-serif; font-size:.65rem; font-weight:400; letter-spacing:.25em; text-transform:uppercase; color:#B8956A; margin-bottom:.2rem; }
+.dato-val { font-family:'DM Sans',sans-serif; font-size:.85rem; color:#4A4A4A; }
+.timeline-item { display:flex; gap:2rem; margin-bottom:2rem; padding-bottom:2rem; border-bottom:1px solid #DEDAD4; }
+.timeline-item:last-child { border-bottom:none; margin-bottom:0; padding-bottom:0; }
+.timeline-year { font-family:'Noto Serif',Georgia,serif; font-size:1.1rem; font-weight:300; color:#B8956A; min-width:52px; padding-top:.1rem; }
+.timeline-title { font-family:'Noto Serif',Georgia,serif; font-size:1rem; font-weight:400; color:#1A1A1A; margin-bottom:.2rem; }
+.timeline-place { font-family:'DM Sans',sans-serif; font-size:.8rem; color:#9A9A9A; margin-bottom:0; }
+.servicio-card { background:#FAFAF8; border:1px solid #DEDAD4; padding:2.5rem; height:100%; transition:all .4s ease; }
+.servicio-card:hover { box-shadow:0 8px 32px rgba(0,0,0,.08); border-color:#B8956A; }
+.servicio-card--featured { border-color:#1A1A1A; background:#FFFFFF; }
+.servicio-num { font-family:'Noto Serif',Georgia,serif; font-size:2.5rem; font-weight:300; color:#B8956A; opacity:.3; line-height:1; margin-bottom:.75rem; }
+.servicio-titulo { font-family:'Noto Serif',Georgia,serif; font-size:1.4rem; font-weight:400; color:#1A1A1A; margin-bottom:.75rem; }
+.servicio-texto { font-family:'DM Sans',sans-serif; font-size:.85rem; color:#4A4A4A; line-height:1.8; margin-bottom:1.25rem; }
+.servicio-lista { list-style:none; padding:0; margin-bottom:1.5rem; }
+.servicio-lista li { font-family:'DM Sans',sans-serif; font-size:.82rem; color:#4A4A4A; padding:.35rem 0 .35rem 1rem; border-bottom:1px solid #F0EDE8; position:relative; }
+.servicio-lista li::before { content:'—'; position:absolute; left:0; color:#B8956A; }
+.servicio-link { font-family:'DM Sans',sans-serif; font-size:.72rem; font-weight:400; letter-spacing:.18em; text-transform:uppercase; color:#1A1A1A; text-decoration:none; transition:color .4s ease; }
+.servicio-link:hover { color:#B8956A; }
+.proceso-step { text-align:center; padding:2rem 1.5rem; background:#FFFFFF; border:1px solid #DEDAD4; height:100%; }
+.proceso-num { font-family:'Noto Serif',Georgia,serif; font-size:2.5rem; font-weight:300; color:#B8956A; line-height:1; margin-bottom:1rem; }
+.proceso-titulo { font-family:'Noto Serif',Georgia,serif; font-size:1.1rem; font-weight:400; color:#1A1A1A; margin-bottom:.5rem; }
+.proceso-texto { font-family:'DM Sans',sans-serif; font-size:.83rem; color:#9A9A9A; line-height:1.7; margin-bottom:0; }
+.contacto-info { border-top:1px solid #DEDAD4; padding-top:1.5rem; }
+.contacto-info-item { display:flex; flex-direction:column; margin-bottom:1.25rem; }
+.contacto-info-label { font-family:'DM Sans',sans-serif; font-size:.65rem; font-weight:400; letter-spacing:.25em; text-transform:uppercase; color:#B8956A; margin-bottom:.2rem; }
+.contacto-info-val { font-family:'DM Sans',sans-serif; font-size:.88rem; color:#4A4A4A; text-decoration:none; }
+a.contacto-info-val:hover { color:#1A1A1A; }
+.contacto-form-wrap { background:#FAFAF8; border:1px solid #DEDAD4; padding:2.5rem; }
+.form-label-custom { font-family:'DM Sans',sans-serif; font-size:.68rem; font-weight:400; letter-spacing:.2em; text-transform:uppercase; color:#4A4A4A; margin-bottom:.4rem; display:block; }
+.form-control-custom { width:100%; background:#FFFFFF; border:1px solid #DEDAD4; padding:.75rem 1rem; font-family:'DM Sans',sans-serif; font-size:.88rem; color:#1A1A1A; outline:none; transition:border-color .4s ease; -webkit-appearance:none; }
+.form-control-custom::placeholder { color:#9A9A9A; }
+.form-control-custom:focus { border-color:#B8956A; box-shadow:0 0 0 3px rgba(184,149,106,.1); }
+textarea.form-control-custom { resize:vertical; min-height:140px; }
+.form-note { font-family:'DM Sans',sans-serif; font-size:.7rem; color:#9A9A9A; margin-bottom:0; }
+.form-success { background:#F0EDE8; border:1px solid #DEDAD4; border-left:3px solid #B8956A; padding:2rem; margin-bottom:1.5rem; }
+.form-success-title { font-family:'Noto Serif',Georgia,serif; font-size:1.4rem; font-weight:400; color:#1A1A1A; margin-bottom:.5rem; }
+.form-success-text { font-family:'DM Sans',sans-serif; font-size:.88rem; color:#4A4A4A; margin-bottom:0; }
+@media (max-width:767px) { .contacto-form-wrap { padding:1.5rem; } .servicio-card { padding:1.75rem; } .timeline-item { gap:1rem; } }

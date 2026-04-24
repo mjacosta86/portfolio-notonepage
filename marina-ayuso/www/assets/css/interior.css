@@ -1,0 +1,51 @@
+/* MARINA AYUSO — interior.css — Blanco · Negro · Rojo */
+.bg-cream{background:#FFF}
+.interior-header{position:relative;padding-top:8rem;padding-bottom:4rem;overflow:hidden;border-bottom:3px solid #000;background:#F0F0F0}
+.interior-header--sobre,.interior-header--servicios,.interior-header--contacto{background:#F0F0F0}
+.interior-header-texture{position:absolute;top:0;left:0;width:100%;height:6px;background:repeating-linear-gradient(90deg,#000 0,#000 20px,#E8001C 20px,#E8001C 40px);pointer-events:none}
+.interior-header-inner{max-width:560px}
+.interior-title{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:clamp(2.5rem,5vw,5rem);font-weight:800;color:#000;line-height:1;margin:.25rem 0 0;text-transform:uppercase}
+.sobre-img-wrap{position:relative;display:inline-block;width:100%}
+.sobre-img-placeholder{width:100%;aspect-ratio:3/4;background:#E0E0E0;border:2px solid #000;display:flex;align-items:center;justify-content:center;color:#666;font-family:'Barlow Condensed',sans-serif;font-size:.72rem;letter-spacing:.15em;text-align:center;text-transform:uppercase;position:relative;z-index:1;box-shadow:6px 6px 0 #E8001C}
+.sobre-img-deco{display:none}
+.bio-text{font-family:'IBM Plex Serif',Georgia,serif;font-size:1rem;font-style:italic;color:#333;line-height:1.85;margin-bottom:1.1rem}
+.datos-rapidos{border-top:3px solid #000;padding-top:1.5rem}
+.dato-item{display:flex;flex-direction:column;margin-bottom:1.1rem}
+.dato-label{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:.65rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:#E8001C;margin-bottom:.2rem}
+.dato-val{font-family:'IBM Plex Serif',Georgia,serif;font-size:.9rem;font-style:italic;color:#222}
+.timeline-item{display:flex;gap:2rem;margin-bottom:2rem;padding-bottom:2rem;border-bottom:2px solid #DDD}
+.timeline-item:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+.timeline-year{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:1.1rem;font-weight:700;color:#E8001C;min-width:52px;padding-top:.1rem}
+.timeline-title{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:1rem;font-weight:700;color:#000;text-transform:uppercase;letter-spacing:.05em;margin-bottom:.2rem}
+.timeline-place{font-family:'IBM Plex Serif',Georgia,serif;font-size:.88rem;font-style:italic;color:#666;margin-bottom:0}
+.servicio-card{background:#FFF;border:2px solid #000;padding:2.5rem;height:100%;transition:all .2s ease;box-shadow:4px 4px 0 #000}
+.servicio-card:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #E8001C}
+.servicio-card--featured{border-color:#E8001C;box-shadow:4px 4px 0 #E8001C}
+.servicio-num{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:3rem;font-weight:800;color:#E8001C;opacity:.3;line-height:1;margin-bottom:.75rem}
+.servicio-titulo{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:1.4rem;font-weight:800;color:#000;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.75rem}
+.servicio-texto{font-family:'IBM Plex Serif',Georgia,serif;font-size:.95rem;font-style:italic;color:#444;line-height:1.8;margin-bottom:1.25rem}
+.servicio-lista{list-style:none;padding:0;margin-bottom:1.5rem}
+.servicio-lista li{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:.82rem;font-weight:500;color:#222;padding:.35rem 0 .35rem 1.25rem;border-bottom:1px solid #EEE;position:relative;text-transform:uppercase;letter-spacing:.06em}
+.servicio-lista li::before{content:'›';position:absolute;left:0;color:#E8001C;font-weight:700;font-size:1rem}
+.servicio-link{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.18em;color:#000;text-decoration:none;text-transform:uppercase;transition:color .2s ease}
+.servicio-link:hover{color:#E8001C}
+.proceso-step{text-align:center;padding:2rem 1.5rem;background:#F0F0F0;border:2px solid #000;height:100%;box-shadow:4px 4px 0 #000}
+.proceso-num{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:3rem;font-weight:800;color:#E8001C;line-height:1;margin-bottom:1rem}
+.proceso-titulo{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:1rem;font-weight:700;color:#000;text-transform:uppercase;letter-spacing:.08em;margin-bottom:.5rem}
+.proceso-texto{font-family:'IBM Plex Serif',Georgia,serif;font-size:.9rem;font-style:italic;color:#666;line-height:1.7;margin-bottom:0}
+.contacto-info{border-top:3px solid #000;padding-top:1.5rem}
+.contacto-info-item{display:flex;flex-direction:column;margin-bottom:1.25rem}
+.contacto-info-label{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:.65rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:#E8001C;margin-bottom:.2rem}
+.contacto-info-val{font-family:'IBM Plex Serif',Georgia,serif;font-size:.95rem;font-style:italic;color:#222;text-decoration:none}
+a.contacto-info-val:hover{color:#E8001C}
+.contacto-form-wrap{background:#F0F0F0;border:2px solid #000;padding:2.5rem;box-shadow:4px 4px 0 #000}
+.form-label-custom{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#000;margin-bottom:.4rem;display:block}
+.form-control-custom{width:100%;background:#FFF;border:2px solid #000;padding:.75rem 1rem;font-family:'IBM Plex Serif',Georgia,serif;font-size:.95rem;font-style:italic;color:#000;outline:none;transition:border-color .2s;-webkit-appearance:none}
+.form-control-custom::placeholder{color:#999}
+.form-control-custom:focus{border-color:#E8001C;box-shadow:3px 3px 0 #E8001C}
+textarea.form-control-custom{resize:vertical;min-height:140px}
+.form-note{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:.68rem;color:#666;margin-bottom:0;text-transform:uppercase;letter-spacing:.1em}
+.form-success{background:#FFF;border:2px solid #000;border-left:6px solid #E8001C;padding:2rem;margin-bottom:1.5rem}
+.form-success-title{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:1.5rem;font-weight:800;color:#000;text-transform:uppercase;margin-bottom:.5rem}
+.form-success-text{font-family:'IBM Plex Serif',Georgia,serif;font-size:.95rem;font-style:italic;color:#444;margin-bottom:0}
+@media(max-width:767px){.contacto-form-wrap{padding:1.5rem}.servicio-card{padding:1.75rem}.timeline-item{gap:1rem}}

@@ -1,0 +1,37 @@
+/* MARINA AYUSO — galeria.css — Blanco · Negro · Rojo */
+.bg-cream{background:#FFFFFF}
+.galeria-header{position:relative;padding-top:7rem;padding-bottom:4rem;overflow:hidden;border-bottom:3px solid #000;background:#F0F0F0}
+.galeria-header--pintura,.galeria-header--escultura,.galeria-header--ceramica,.galeria-header--restauracion{background:#F0F0F0}
+.galeria-header-texture{position:absolute;top:0;left:0;width:100%;height:6px;background:repeating-linear-gradient(90deg,#000 0,#000 20px,#E8001C 20px,#E8001C 40px);pointer-events:none}
+.galeria-header-inner{max-width:560px}
+.galeria-title{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:clamp(2.5rem,5vw,5rem);font-weight:800;color:#000;line-height:1;margin:.25rem 0 .5rem;text-transform:uppercase;letter-spacing:-0.01em}
+.galeria-subtitle{font-family:'IBM Plex Serif',Georgia,serif;font-size:.95rem;font-style:italic;color:#555}
+.galeria-nav{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.5rem}
+.galeria-nav-link{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:.75rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#000;text-decoration:none;padding:.4rem 1.1rem;border:2px solid #000;background:#FFF;transition:all .2s ease;box-shadow:3px 3px 0 #000}
+.galeria-nav-link:hover{background:#E8001C;color:#FFF;border-color:#E8001C;box-shadow:3px 3px 0 #000}
+.galeria-nav-link.active{background:#000;color:#E8001C;border-color:#000;box-shadow:none}
+.galeria-grid{background:#FFF}
+.obra-card{background:#FFF;border:2px solid #000;overflow:hidden;transition:all .2s ease;cursor:pointer;box-shadow:4px 4px 0 #000}
+.obra-card:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #E8001C}
+.obra-img-wrap{position:relative;overflow:hidden;aspect-ratio:4/3}
+.obra-img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}
+.obra-card:hover .obra-img{transform:scale(1.04)}
+.obra-overlay{position:absolute;inset:0;background:rgba(0,0,0,.75);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .2s ease}
+.obra-card:hover .obra-overlay{opacity:1}
+.obra-zoom-btn{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#E8001C;background:transparent;border:2px solid #E8001C;padding:.6rem 1.5rem;cursor:pointer;transition:all .2s ease}
+.obra-zoom-btn:hover{background:#E8001C;color:#FFF}
+.obra-info{padding:1rem 1.25rem;border-top:2px solid #000}
+.obra-titulo{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:1rem;font-weight:700;color:#000;text-transform:uppercase;letter-spacing:.06em;margin-bottom:.2rem}
+.obra-meta{font-family:'IBM Plex Serif',Georgia,serif;font-size:.82rem;font-style:italic;color:#666;margin-bottom:0}
+.obra-modal-content{background:#F0F0F0;border:3px solid #000;box-shadow:8px 8px 0 #E8001C;overflow:hidden;min-height:70vh}
+.obra-modal-close{position:absolute;top:1rem;right:1rem;z-index:10;background:#000;color:#E8001C;border:none;width:36px;height:36px;font-size:.75rem;font-weight:700;cursor:pointer;transition:background .2s ease;font-family:'Barlow Condensed',sans-serif}
+.obra-modal-close:hover{background:#E8001C;color:#FFF}
+.obra-modal-img-col{background:#E0E0E0;border-right:3px solid #000;display:flex;align-items:center;justify-content:center;min-height:400px}
+.obra-modal-img{width:100%;height:100%;object-fit:contain;display:block}
+.obra-modal-info-col{padding:3rem 2rem;display:flex;flex-direction:column;justify-content:center;background:#F0F0F0}
+.obra-modal-titulo{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:2rem;font-weight:800;color:#000;line-height:1;text-transform:uppercase;letter-spacing:-.01em}
+.obra-modal-meta{border-top:3px solid #000;padding-top:1.5rem;margin-top:1.5rem}
+.obra-modal-row{display:flex;flex-direction:column;margin-bottom:1.25rem}
+.obra-modal-label{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:.65rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:#E8001C;margin-bottom:.2rem}
+.obra-modal-val{font-family:'IBM Plex Serif',Georgia,serif;font-size:.92rem;font-style:italic;color:#222}
+@media(max-width:991px){.obra-modal-img-col{min-height:260px}.obra-modal-info-col{padding:1.5rem}}

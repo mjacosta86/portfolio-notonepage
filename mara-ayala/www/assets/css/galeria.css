@@ -1,0 +1,40 @@
+/* MARA AYALA — galeria.css — Navy · Blanco · Dorado */
+.bg-cream{background:#F0F5FF}
+.galeria-header{position:relative;padding-top:7rem;padding-bottom:4rem;overflow:hidden}
+.galeria-header--pintura{background:linear-gradient(135deg,#EBF0FF,#DDE8FF)}
+.galeria-header--escultura{background:linear-gradient(135deg,#E8EEFF,#D8E4FF)}
+.galeria-header--ceramica{background:linear-gradient(135deg,#FFF8EC,#FFEFD0)}
+.galeria-header--restauracion{background:linear-gradient(135deg,#E8F4FF,#D0E8FF)}
+.galeria-header-texture{position:absolute;inset:0;pointer-events:none}
+.galeria-header-inner{max-width:560px}
+.galeria-title{font-family:'Playfair Display',Georgia,serif;font-size:clamp(2.5rem,5vw,4.5rem);font-weight:700;color:#1B3A5C;line-height:1.05;margin:.25rem 0 .5rem}
+.galeria-subtitle{font-family:'Lato',sans-serif;font-size:.82rem;letter-spacing:.15em;color:#5B88B0;text-transform:uppercase}
+.galeria-nav{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:1.5rem}
+.galeria-nav-link{font-family:'Lato',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#2E5F8A;text-decoration:none;padding:.4rem 1.1rem;border:2px solid #B8C8F0;border-radius:50px;background:transparent;transition:all .3s ease}
+.galeria-nav-link:hover{background:#DDE8FF;color:#1B3A5C;border-color:#1B4FD8}
+.galeria-nav-link.active{background:#1B3A5C;color:#C9A84C;border-color:#1B3A5C}
+.galeria-grid{background:#FFFFFF}
+.obra-card{background:#F0F5FF;border:1px solid #B8C8F0;border-radius:8px;overflow:hidden;transition:all .3s ease;cursor:pointer}
+.obra-card:hover{transform:translateY(-6px);box-shadow:0 16px 48px rgba(27,58,92,.2);border-color:#C9A84C}
+.obra-img-wrap{position:relative;overflow:hidden;aspect-ratio:4/3}
+.obra-img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.obra-card:hover .obra-img{transform:scale(1.04)}
+.obra-overlay{position:absolute;inset:0;background:rgba(27,58,92,.6);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .3s ease}
+.obra-card:hover .obra-overlay{opacity:1}
+.obra-zoom-btn{font-family:'Lato',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#C9A84C;background:transparent;border:2px solid #C9A84C;padding:.6rem 1.5rem;border-radius:50px;cursor:pointer;transition:all .3s ease}
+.obra-zoom-btn:hover{background:#C9A84C;color:#1B3A5C}
+.obra-info{padding:1rem 1.25rem}
+.obra-titulo{font-family:'Playfair Display',Georgia,serif;font-size:1.05rem;font-weight:700;color:#1B3A5C;margin-bottom:.2rem}
+.obra-meta{font-family:'Lato',sans-serif;font-size:.78rem;color:#5B88B0;margin-bottom:0;letter-spacing:.04em}
+.obra-modal-content{background:#F0F5FF;border:none;border-radius:8px;overflow:hidden;min-height:70vh}
+.obra-modal-close{position:absolute;top:1rem;right:1rem;z-index:10;background:rgba(27,58,92,.7);color:#C9A84C;border:none;width:36px;height:36px;border-radius:50%;font-size:.75rem;cursor:pointer;transition:background .3s}
+.obra-modal-close:hover{background:#1B3A5C}
+.obra-modal-img-col{background:#DDE8FF;display:flex;align-items:center;justify-content:center;min-height:400px}
+.obra-modal-img{width:100%;height:100%;object-fit:contain;display:block}
+.obra-modal-info-col{padding:3rem 2rem;display:flex;flex-direction:column;justify-content:center;background:#F0F5FF}
+.obra-modal-titulo{font-family:'Playfair Display',Georgia,serif;font-size:1.8rem;font-weight:700;color:#1B3A5C;line-height:1.15}
+.obra-modal-meta{border-top:2px solid #B8C8F0;padding-top:1.5rem;margin-top:1.5rem}
+.obra-modal-row{display:flex;flex-direction:column;margin-bottom:1.25rem}
+.obra-modal-label{font-family:'Lato',sans-serif;font-size:.65rem;font-weight:700;letter-spacing:.25em;text-transform:uppercase;color:#C9A84C;margin-bottom:.2rem}
+.obra-modal-val{font-family:'Lato',sans-serif;font-size:.88rem;color:#2E5F8A}
+@media(max-width:991px){.obra-modal-img-col{min-height:260px}.obra-modal-info-col{padding:1.5rem}}

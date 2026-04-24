@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M·A·Y — Colección de Portfolios</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,300;0,400;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root { --ink: #0A0A0A; --white: #FAFAF8; --dim: #888; }
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'DM Sans', sans-serif; background: var(--ink); color: var(--white); overflow-x: hidden; cursor: none; }
+
+        /* Cursor */
+        .cursor { position: fixed; width: 10px; height: 10px; background: var(--white); border-radius: 50%; pointer-events: none; z-index: 9999; transform: translate(-50%,-50%); transition: width .3s, height .3s; mix-blend-mode: difference; }
+        .cursor.hover { width: 48px; height: 48px; }
+
+        /* Header */
+        header { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 1.5rem 3rem; mix-blend-mode: difference; }
+        .header-brand { font-family: 'Cormorant Garant', serif; font-size: .9rem; font-weight: 400; letter-spacing: .3em; color: var(--white); text-decoration: none; }
+        .header-count { font-family: 'DM Sans', sans-serif; font-size: .7rem; font-weight: 300; letter-spacing: .2em; text-transform: uppercase; color: var(--dim); }
+
+        /* Hero */
+        .hero { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; position: relative; padding: 8rem 2rem 4rem; overflow: hidden; }
+        .hero::before { content: ''; position: absolute; inset: 0; background-image: repeating-linear-gradient(-45deg, transparent, transparent 60px, rgba(255,255,255,.025) 60px, rgba(255,255,255,.025) 61px); pointer-events: none; }
+        .hero-eyebrow { font-size: .65rem; font-weight: 300; letter-spacing: .45em; text-transform: uppercase; color: var(--dim); margin-bottom: 2rem; animation: fadeUp .8s ease both; }
+        .hero-title { font-family: 'Cormorant Garant', serif; font-size: clamp(4rem, 10vw, 10rem); font-weight: 300; line-height: .95; color: var(--white); margin-bottom: 1.5rem; animation: fadeUp .9s .1s ease both; }
+        .hero-title em { font-style: italic; font-weight: 300; display: block; color: rgba(255,255,255,.4); }
+        .hero-sub { font-size: .78rem; font-weight: 300; letter-spacing: .2em; text-transform: uppercase; color: var(--dim); margin-bottom: 4rem; animation: fadeUp .9s .2s ease both; }
+        .hero-scroll { display: flex; flex-direction: column; align-items: center; gap: .5rem; animation: fadeIn 1.5s .8s ease both; }
+        .hero-scroll span { font-size: .6rem; letter-spacing: .3em; text-transform: uppercase; color: var(--dim); }
+        .hero-scroll-line { width: 1px; height: 50px; background: linear-gradient(to bottom, rgba(255,255,255,.3), transparent); animation: scrollPulse 2s ease-in-out infinite; }
+
+        /* Grid */
+        .grid-section { padding: 2rem 2rem 8rem; max-width: 1400px; margin: 0 auto; }
+        .grid-label { font-size: .62rem; letter-spacing: .4em; text-transform: uppercase; color: var(--dim); text-align: center; margin-bottom: 4rem; }
+        .portfolio-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5px; }
+
+        /* Cards */
+        .portfolio-card { position: relative; overflow: hidden; aspect-ratio: 4/3; display: block; text-decoration: none; cursor: none; }
+        .portfolio-card:first-child, .portfolio-card:nth-child(6) { grid-column: span 2; aspect-ratio: 16/7; }
+
+        .card-1 { background: linear-gradient(135deg, #F7F0E6 0%, #EDE3D3 100%); }
+        .card-2 { background: linear-gradient(150deg, #0F2440 0%, #1B3A5C 55%, #2E5F8A 100%); }
+        .card-3 { background: linear-gradient(160deg, #F3F2EF 0%, #EDE8E2 100%); }
+        .card-4 { background: linear-gradient(135deg, #0D0D0D 0%, #1E1E1E 100%); }
+        .card-5 { background: linear-gradient(135deg, #143320 0%, #1E4A2E 55%, #2E5A3C 100%); }
+        .card-6 { background: linear-gradient(160deg, #FAFAF8 0%, #F0EDE8 100%); }
+
+        .card-num { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); font-family: 'Cormorant Garant', serif; font-size: clamp(6rem, 15vw, 14rem); font-weight: 300; line-height: 1; pointer-events: none; user-select: none; transition: opacity .4s, transform .4s; }
+        .card-1 .card-num { color: rgba(196,113,74,.15); }
+        .card-2 .card-num { color: rgba(201,168,76,.12); }
+        .card-3 .card-num { color: rgba(107,143,113,.15); }
+        .card-4 .card-num { color: rgba(196,53,74,.1); }
+        .card-5 .card-num { color: rgba(212,184,150,.12); }
+        .card-6 .card-num { color: rgba(184,149,106,.15); }
+
+        .card-info { position: absolute; bottom: 0; left: 0; right: 0; padding: 2rem; background: linear-gradient(to top, rgba(0,0,0,.7) 0%, transparent 100%); transform: translateY(20px); opacity: 0; transition: transform .4s ease, opacity .4s ease; }
+        .card-1 .card-info, .card-3 .card-info, .card-6 .card-info { background: linear-gradient(to top, rgba(0,0,0,.5) 0%, transparent 100%); }
+
+        .portfolio-card:hover .card-info { transform: translateY(0); opacity: 1; }
+        .portfolio-card:hover .card-num { opacity: .05; transform: translate(-50%,-50%) scale(1.1); }
+
+        .card-nombre { font-family: 'Cormorant Garant', serif; font-size: clamp(1.4rem, 3vw, 2.2rem); font-weight: 400; color: #fff; line-height: 1.1; margin-bottom: .3rem; }
+        .card-estilo { font-size: .68rem; font-weight: 300; letter-spacing: .2em; text-transform: uppercase; color: rgba(255,255,255,.55); margin-bottom: 1rem; }
+        .card-cta { display: inline-flex; align-items: center; gap: .5rem; font-size: .68rem; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: #fff; }
+        .card-cta::after { content: '→'; transition: transform .3s; }
+        .portfolio-card:hover .card-cta::after { transform: translateX(4px); }
+
+        .card-pill { position: absolute; top: 1.5rem; right: 1.5rem; font-size: .6rem; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; padding: .3rem .85rem; border-radius: 50px; }
+        .card-1 .card-pill { background: rgba(196,113,74,.2); color: #C4714A; border: 1px solid rgba(196,113,74,.3); }
+        .card-2 .card-pill { background: rgba(201,168,76,.2); color: #C9A84C; border: 1px solid rgba(201,168,76,.3); }
+        .card-3 .card-pill { background: rgba(107,143,113,.2); color: #6B8F71; border: 1px solid rgba(107,143,113,.3); }
+        .card-4 .card-pill { background: rgba(196,53,74,.2); color: #C4354A; border: 1px solid rgba(196,53,74,.3); }
+        .card-5 .card-pill { background: rgba(212,184,150,.2); color: #D4B896; border: 1px solid rgba(212,184,150,.3); }
+        .card-6 .card-pill { background: rgba(184,149,106,.2); color: #B8956A; border: 1px solid rgba(184,149,106,.3); }
+
+        .card-divider { position: absolute; top: 1.5rem; left: 1.5rem; width: 30px; height: 1px; opacity: .3; }
+        .card-1 .card-divider, .card-3 .card-divider, .card-6 .card-divider { background: #333; }
+        .card-2 .card-divider, .card-4 .card-divider, .card-5 .card-divider { background: #fff; }
+
+        /* Footer */
+        footer { border-top: 1px solid rgba(255,255,255,.08); padding: 2rem 3rem; display: flex; align-items: center; justify-content: space-between; }
+        .footer-brand { font-family: 'Cormorant Garant', serif; font-size: .9rem; letter-spacing: .2em; color: rgba(255,255,255,.35); }
+        .footer-note { font-size: .65rem; letter-spacing: .15em; color: rgba(255,255,255,.2); text-transform: uppercase; }
+
+        /* Animaciones */
+        @keyframes fadeUp { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+        @keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
+        @keyframes scrollPulse { 0%,100% { opacity:.3; transform:scaleY(1); } 50% { opacity:.8; transform:scaleY(1.1); } }
+
+        /* Responsive */
+        @media (max-width:900px) {
+            .portfolio-grid { grid-template-columns: 1fr 1fr; }
+            .portfolio-card:first-child, .portfolio-card:nth-child(6) { grid-column: span 2; }
+            header { padding: 1.25rem 1.5rem; }
+        }
+        @media (max-width:600px) {
+            .portfolio-grid { grid-template-columns: 1fr; gap: 1px; }
+            .portfolio-card:first-child, .portfolio-card:nth-child(6) { grid-column: span 1; aspect-ratio: 4/3; }
+            header { padding: 1rem; }
+            .grid-section { padding: 1rem 1rem 5rem; }
+            body { cursor: auto; }
+            .cursor { display: none; }
+            .card-info { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cursor" id="cursor"></div>
+
+    <header>
+        <span class="header-brand">M · A · Y</span>
+        <span class="header-count">6 diseños · Una sola página</span>
+    </header>
+
+    <section class="hero">
+        <p class="hero-eyebrow">Colección de portfolios artísticos</p>
+        <h1 class="hero-title">Elige<br><em>tu diseño</em></h1>
+        <p class="hero-sub">Pintura · Escultura · Cerámica · Restauración</p>
+        <div class="hero-scroll">
+            <span>Ver diseños</span>
+            <div class="hero-scroll-line"></div>
+        </div>
+    </section>
+
+    <section class="grid-section">
+        <p class="grid-label">Explora y compara · Haz clic para abrir</p>
+        <div class="portfolio-grid">
+
+            <a class="portfolio-card card-1" href="maya-arevalo/www/index.html">
+                <div class="card-divider"></div>
+                <span class="card-num">1</span>
+                <span class="card-pill">Terracota · Crema</span>
+                <div class="card-info">
+                    <h2 class="card-nombre">Maya Arévalo</h2>
+                    <p class="card-estilo">Cálido · Artesanal · Serif</p>
+                    <span class="card-cta">Ver diseño</span>
+                </div>
+            </a>
+
+            <a class="portfolio-card card-2" href="mara-ayala/www/index.html">
+                <div class="card-divider"></div>
+                <span class="card-num">2</span>
+                <span class="card-pill">Navy · Dorado</span>
+                <div class="card-info">
+                    <h2 class="card-nombre">Mara Ayala</h2>
+                    <p class="card-estilo">Mediterráneo · Elegante · Sans</p>
+                    <span class="card-cta">Ver diseño</span>
+                </div>
+            </a>
+
+            <a class="portfolio-card card-3" href="mireia-ayus/www/index.html">
+                <div class="card-divider"></div>
+                <span class="card-num">3</span>
+                <span class="card-pill">Salvia · Carbón</span>
+                <div class="card-info">
+                    <h2 class="card-nombre">Mireia Ayús</h2>
+                    <p class="card-estilo">Nórdico · Minimalista · Clásico</p>
+                    <span class="card-cta">Ver diseño</span>
+                </div>
+            </a>
+
+            <a class="portfolio-card card-4" href="marina-ayuso/www/index.html">
+                <div class="card-divider"></div>
+                <span class="card-num">4</span>
+                <span class="card-pill">Negro · Burdeos</span>
+                <div class="card-info">
+                    <h2 class="card-nombre">Marina Ayuso</h2>
+                    <p class="card-estilo">Editorial · Oscuro · Rompedor</p>
+                    <span class="card-cta">Ver diseño</span>
+                </div>
+            </a>
+
+            <a class="portfolio-card card-5" href="malena-ayon/www/index.html">
+                <div class="card-divider"></div>
+                <span class="card-num">5</span>
+                <span class="card-pill">Verde · Champán</span>
+                <div class="card-info">
+                    <h2 class="card-nombre">Malena Ayón</h2>
+                    <p class="card-estilo">Botánico · Lujoso · Orgánico</p>
+                    <span class="card-cta">Ver diseño</span>
+                </div>
+            </a>
+
+            <a class="portfolio-card card-6" href="marta-ayala/www/index.html">
+                <div class="card-divider"></div>
+                <span class="card-num">6</span>
+                <span class="card-pill">Blanco · Dorado</span>
+                <div class="card-info">
+                    <h2 class="card-nombre">Marta Ayala</h2>
+                    <p class="card-estilo">Japandi · Sereno · Tipográfico</p>
+                    <span class="card-cta">Ver diseño</span>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <footer>
+        <span class="footer-brand">M · A · Y</span>
+        <span class="footer-note">© 2025 · Colección de portfolios artísticos</span>
+    </footer>
+
+    <script>
+        const cursor = document.getElementById('cursor');
+        document.addEventListener('mousemove', e => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top  = e.clientY + 'px';
+        });
+        document.querySelectorAll('a').forEach(el => {
+            el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
+            el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
+        });
+    </script>
+</body>
+</html>
